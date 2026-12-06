@@ -8,6 +8,8 @@ import re
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 # Include every research type, including future additions and Swift-mangled symbols.
 FORBIDDEN = r"HEX_RESEARCH|Research[A-Za-z0-9_]*|TypingLab|PromptDrill|KeyboardTouchPayload|hex[.]keyboard[.]research|hex-research-|[.]research(?:[.]keyboard)?|/v1/drops/|real_drop_features|prompt_drill"
 # Research-only UI copy must not slip through the shared localization catalog.

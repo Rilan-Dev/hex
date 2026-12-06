@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "bun scripts/release-data.ts --mode dev && vite",
-    "build": "bun scripts/build.ts",
+    "dev": "node init && bun scripts/release-data.ts --mode dev && vite",
+    "build": "node init && bun scripts/build.ts",
     "test": "bun test",
     "preview": "vite preview",
     "check:downloads": "bun scripts/check-downloads.ts",
