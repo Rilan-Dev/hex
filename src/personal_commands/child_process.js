@@ -3,6 +3,9 @@
 // `input`, written to the program's stdin. `hex.d.ts` types the subset.
 
 import io from "hex:io"
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const CUSTOM = Symbol.for("nodejs.util.promisify.custom")
 
@@ -162,4 +165,4 @@ function promised(start) {
 Object.defineProperty(execFile, CUSTOM, { value: promised(execFile) })
 Object.defineProperty(exec, CUSTOM, { value: promised(exec) })
 
-export default { exec, execFile }
+export default { exec, execFile };
